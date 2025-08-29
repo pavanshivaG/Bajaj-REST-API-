@@ -101,13 +101,13 @@ function processArrayData(data) {
   const day = String(currentDate.getDate()).padStart(2, '0');
   const month = String(currentDate.getMonth() + 1).padStart(2, '0');
   const year = currentDate.getFullYear();
-  const user_id = `john_doe_${day}${month}${year}`;
+  const user_id = `pavan_${day}${month}${year}`;
 
   return {
     is_success: true,
     user_id: user_id,
-    email: "john@xyz.com",
-    roll_number: "ABCD123",
+    email: "pavanshivagolla5@gmail.com",
+    roll_number: "22BCE3217",
     odd_numbers: oddNumbers,
     even_numbers: evenNumbers,
     alphabets: alphabets,
